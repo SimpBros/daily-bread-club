@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Terms · Daily Bread Club</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%239a4a28'/><circle cx='50' cy='48' r='22' fill='%23f3c983'/></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,600;1,9..144,500&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script src="config.js"></script>
+</head>
+<body>
+<div class="page">
+  <p class="crumb"><a href="./">← Daily Bread Club</a></p>
+  <h1>Terms</h1>
+  <p class="fine">Last updated: November 29, 2026</p>
+  <ol>
+    <li><b>What you’re buying.</b> For $1 (USD) per month you buy a digital subscription: one email each morning with a short Bible verse from the Berean Standard Bible and one original sentence of encouragement. You may also read that day’s entry on the free preview page. You get nothing else: no printed item, no app, no community, no prayer service, no pastoral care, and no ministry.</li>
+    <li><b>Not a donation.</b> This is not a donation, a charity, a church, or a fundraiser. Payments are not tax-deductible. Daily Bread Club is a small paid website and email subscription.</li>
+    <li><b>Billing and cancellation.</b> The subscription renews each month at $1 until you cancel. You may cancel anytime. After you cancel, you will not be charged again, and access continues through the period you have already paid. We do not refund a month that has already started, except where the law requires otherwise.</li>
+    <li><b>Email delivery.</b> We aim to send the morning note around 6:00 a.m. America/Chicago. We cannot promise that every email will arrive, or arrive on time. Inbox filters, address changes, and outages are outside our full control. The preview page is offered as a backup for that day’s reading.</li>
+    <li><b>Payments.</b> Payments are processed by Stripe. We never see or store your full card details.</li>
+    <li><b>Scripture.</b> Verse text is from the Berean Standard Bible (BSB), which has been dedicated to the public domain, and is cited as BSB. The encouragement line is original to Daily Bread Club and is not Scripture.</li>
+    <li><b>No promise of permanence.</b> We intend to keep the club running and to write further months of readings, but we do not guarantee that the site or the emails will continue for any length of time. If we end the club, we will stop billing.</li>
+    <li><b>Age.</b> You must be at least 18, or have a parent or guardian’s permission, to subscribe.</li>
+    <li><b>Limits.</b> The site and emails are provided “as is.” To the extent the law allows, our total liability to you is limited to the amount you paid in the three months before a claim.</li>
+    <li><b>Contact.</b> <span id="contactSlot">Use the contact details on the site if they are listed, or reply through the page you arrived from.</span></li>
+  </ol>
+</div>
+<script>
+(function(){
+  var C = window.DBC_CONFIG || {};
+  var s = document.getElementById("contactSlot");
+  if (C.contact && s) {
+    var e = String(C.contact).replace(/</g, "");
+    s.innerHTML = '<a href="mailto:' + e + '">' + e + '</a>.';
+  }
+})();
+</script>
+</body>
+</html>
