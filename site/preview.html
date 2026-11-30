@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Today’s preview · Daily Bread Club</title>
+<meta name="description" content="A free preview of this morning’s Daily Bread Club reading: one short Bible verse from the Berean Standard Bible, and one sentence of encouragement.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%239a4a28'/><circle cx='50' cy='48' r='22' fill='%23f3c983'/></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;1,9..144,500;1,9..144,600&family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script src="config.js"></script>
+<script src="days.js"></script>
+</head>
+<body>
+<div class="page">
+  <p class="crumb"><a href="./">← Daily Bread Club</a></p>
+  <h1>Today’s preview</h1>
+  <p class="lead" id="previewLead">A free look at this morning’s reading. Members receive the same note by email.</p>
+  <article class="sample today-card" id="sample" aria-live="polite">
+    <p class="when" id="sampleWhen"></p>
+    <blockquote>
+      <p id="sampleText"></p>
+      <cite id="sampleCite"></cite>
+    </blockquote>
+    <p class="encourage"><span class="lbl">A word of encouragement</span><span id="sampleNote"></span></p>
+  </article>
+  <div class="cta-block">
+    <a class="btn" id="joinBtn" href="./#join" rel="noopener">Opens soon · $1/month</a>
+    <p class="fine">$1 a month. Cancel anytime. Scripture from the Berean Standard Bible (BSB), public domain. The encouragement line is original and is not Scripture.</p>
+  </div>
+</div>
+<script src="app.js"></script>
+</body>
+</html>
