@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Daily Bread Club — A verse each morning, $1 a month</title>
+<meta name="description" content="For $1 a month, wake up to one short Bible verse and one sentence of encouragement. Cancel anytime. Scripture from the Berean Standard Bible.">
+<meta property="og:title" content="Daily Bread Club — A verse each morning, $1 a month">
+<meta property="og:description" content="One short Bible verse and one sentence of encouragement, sent each morning. $1 a month. Cancel anytime.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://simpbros.github.io/daily-bread-club/">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Daily Bread Club — A verse each morning, $1 a month">
+<meta name="twitter:description" content="One short Bible verse and one sentence of encouragement, sent each morning. $1 a month. Cancel anytime.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%239a4a28'/><circle cx='50' cy='48' r='22' fill='%23f3c983'/><rect x='18' y='72' width='64' height='6' rx='3' fill='%23d9ae5a'/></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;1,9..144,500;1,9..144,600&family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script src="config.js"></script>
+<script src="days.js"></script>
+</head>
+<body>
+<a class="skip" href="#join">Skip to join</a>
+<div class="banner">A quiet morning practice · $1 a month · Cancel anytime</div>
+<header class="hero wrap">
+  <span class="kicker">Daily Bread Club</span>
+  <svg class="sun" viewBox="0 0 64 64" aria-hidden="true">
+    <circle cx="32" cy="30" r="12" fill="#f3c983" stroke="#c4923a" stroke-width="1.5"/>
+    <g stroke="#c4923a" stroke-width="1.75" stroke-linecap="round">
+      <path d="M32 8v6M32 46v6M14 30h6M44 30h6M19 17l4.2 4.2M40.8 38.8L45 43M19 43l4.2-4.2M40.8 21.2L45 17"/>
+    </g>
+    <path d="M12 54c6-8 14-12 20-12s14 4 20 12" fill="none" stroke="#9a4a28" stroke-width="1.75" stroke-linecap="round"/>
+  </svg>
+  <h1>One verse.<br><em>One word of courage.</em><br>Every morning.</h1>
+  <p class="sub">For $1 a month, a short Bible verse and a single sentence of encouragement arrive in your inbox each morning. That is the whole club. Cancel anytime.</p>
+</header>
+
+<main class="wrap">
+  <article class="sample" id="sample" aria-live="polite">
+    <p class="when" id="sampleWhen">A sample of this morning’s bread</p>
+    <blockquote>
+      <p id="sampleText"></p>
+      <cite id="sampleCite"></cite>
+    </blockquote>
+    <p class="encourage"><span class="lbl">A word of encouragement</span><span id="sampleNote"></span></p>
+    <a class="preview-link" href="preview.html">See today’s free preview →</a>
+  </article>
+
+  <div class="cta-block" id="join">
+    <a class="btn" id="joinBtn" href="#join" rel="noopener">Opens soon · $1/month</a>
+    <p class="fine" id="joinFine">Membership opens as soon as checkout is ready. $1 a month, cancel anytime. This is a small paid subscription, not a donation or a ministry.</p>
+  </div>
+
+  <section id="what">
+    <h2>What members get</h2>
+    <p class="lead">Nothing more, and nothing less, than a faithful morning note.</p>
+    <div class="features">
+      <article class="feature">
+        <h3>One short verse</h3>
+        <p>Each morning, one passage from the Berean Standard Bible (BSB). The wording is the official public-domain text, cited as BSB.</p>
+      </article>
+      <article class="feature">
+        <h3>One sentence</h3>
+        <p>A single original line of encouragement, clearly set apart from Scripture. Not a sermon, a feed, or a long devotion.</p>
+      </article>
+      <article class="feature">
+        <h3>$1 a month</h3>
+        <p>A small subscription you can cancel anytime. No annual lock-in, no surprise add-ons, no member counts to impress you with.</p>
+      </article>
+    </div>
+  </section>
+
+  <section id="how">
+    <h2>How it works</h2>
+    <div class="step"><div class="num" aria-hidden="true"></div><div><h3>Join for $1 a month</h3><p>When checkout opens, you will pay through Stripe. Your email is used only to send the morning note and account messages.</p></div></div>
+    <div class="step"><div class="num" aria-hidden="true"></div><div><h3>Wake up to today’s reading</h3><p>The email is aimed for about 6:00 a.m. in America/Chicago. You can also read that day’s entry on the free preview page.</p></div></div>
+    <div class="step"><div class="num" aria-hidden="true"></div><div><h3>Cancel whenever you like</h3><p>Use the billing portal in your welcome email, or write us once a contact address is listed. Access continues through the period you have already paid.</p></div></div>
+  </section>
+
+  <section id="faq">
+    <h2>FAQ</h2>
+    <details>
+      <summary>What do I get for $1 a month?</summary>
+      <p>One email each morning with a short Bible verse (Berean Standard Bible) and one original sentence of encouragement. You can also read that day’s entry on the free preview page. There is no printed item, app, community, or prayer service included.</p>
+    </details>
+    <details>
+      <summary>When does the email arrive?</summary>
+      <p>It is scheduled for about 6:00 a.m. in the America/Chicago time zone (6 a.m. in winter, 7 a.m. during daylight saving). Filters sometimes delay or hide mail, so the preview page is there as a backup.</p>
+    </details>
+    <details>
+      <summary>Which Bible translation is this?</summary>
+      <p>The Berean Standard Bible (BSB), which has been dedicated to the public domain. Every reading is cited as BSB. The encouragement line is original to this club and is not Scripture.</p>
+    </details>
+    <details>
+      <summary>Can I cancel anytime?</summary>
+      <p>Yes. Cancel whenever you like. You will not be billed again after you cancel. We do not refund a month that has already started, except where the law requires otherwise.</p>
+    </details>
+    <details>
+      <summary>Is this a church, a ministry, or a donation?</summary>
+      <p>No. Daily Bread Club is a small paid digital subscription. It is not a church, a charity, or a fundraiser, and payments are not tax-deductible.</p>
+    </details>
+    <details>
+      <summary>What happens after December?</summary>
+      <p>A 31-day December starter bank is ready now. Further months will be written before that bank runs out, so members keep receiving a fresh morning reading.</p>
+    </details>
+    <details>
+      <summary>Who is this for?</summary>
+      <p>Anyone 18 or older (or with a parent or guardian’s permission) who wants a short, steady Scripture reading in the morning. You must be able to receive email.</p>
+    </details>
+  </section>
+
+  <section id="privacy">
+    <div class="privacy-note">
+      <h2>A note on privacy</h2>
+      <p>We use your email only to send the daily reading and messages about your membership (receipts, cancel links, and rare service notices). We do not sell your address, and we do not add you to any other list. Payments are processed by Stripe; we never see or store your full card number. For the full picture, read the <a href="privacy.html">Privacy</a> page and the <a href="terms.html">Terms</a>.</p>
+    </div>
+  </section>
+</main>
+
+<footer class="wrap">
+  <div class="nav">
+    <a href="preview.html">Today’s preview</a>
+    <a href="terms.html">Terms</a>
+    <a href="privacy.html">Privacy</a>
+    <span id="contactLine" hidden> · <a id="contact" href="#">Email us</a></span>
+  </div>
+  <p>Daily Bread Club is a small paid subscription. Not a donation, not a charity, not a ministry. Cancel anytime.</p>
+  <p>Scripture quotations are from the Berean Standard Bible (BSB), public domain.</p>
+</footer>
+<script src="app.js"></script>
+</body>
+</html>
