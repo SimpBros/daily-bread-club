@@ -1,0 +1,32 @@
+name: Send today's reading
+on:
+  schedule:
+    # 6:00 a.m. America/Chicago in winter (CST); 7:00 a.m. during CDT.
+    - cron: "0 12 * * *"
+  workflow_dispatch: {}
+permissions:
+  contents: read
+concurrency:
+  group: send
+  cancel-in-progress: false
+jobs:
+  send:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Send today's email
+        env:
+          STRIPE_KEY: ${{ secrets.STRIPE_KEY }}
+          STRIPE_PRICE_ID: ${{ secrets.STRIPE_PRICE_ID }}
+          BREVO_API_KEY: ${{ secrets.BREVO_API_KEY }}
+          RESEND_API_KEY: ${{ secrets.RESEND_API_KEY }}
+          FROM_EMAIL: ${{ secrets.FROM_EMAIL }}
+          FROM_NAME: ${{ secrets.FROM_NAME }}
+          PORTAL_URL: ${{ secrets.PORTAL_URL }}
+          MAILING_ADDRESS: ${{ secrets.MAILING_ADDRESS }}
+          SITE_URL: https://simpbros.github.io/daily-bread-club/
+          TIMEZONE: America/Chicago
+        run: python scripts/send.py
