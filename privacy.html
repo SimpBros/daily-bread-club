@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Privacy · Daily Bread Club</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%239a4a28'/><circle cx='50' cy='48' r='22' fill='%23f3c983'/></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,600;1,9..144,500&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script src="config.js"></script>
+</head>
+<body>
+<div class="page">
+  <p class="crumb"><a href="./">← Daily Bread Club</a></p>
+  <h1>Privacy</h1>
+  <p class="fine">Last updated: November 29, 2026</p>
+  <ol>
+    <li><b>What we collect.</b> When you subscribe, Stripe collects your email address, payment details, and the information needed to process the $1 monthly charge. We use your email to send the daily reading and messages about your membership (receipts, cancellation, and rare service notices). This site itself does not use advertising cookies or a marketing pixel.</li>
+    <li><b>What we do not do.</b> We do not sell your email address. We do not share it with other projects or lists. We do not use it for a newsletter beyond the daily reading you paid for, unless you separately ask us to.</li>
+    <li><b>Who processes it.</b> Payments are processed by Stripe. Emails will be sent through a sending provider (planned: Brevo, or another free provider named in our launch notes) once sending is turned on. Those companies process data under their own terms, only so we can bill you and deliver the morning note.</li>
+    <li><b>How long we keep it.</b> We keep membership records as long as your subscription is active and for a reasonable period afterward as needed for receipts, cancellations, and legal accounting. You can cancel anytime. After cancellation we stop sending the daily reading.</li>
+    <li><b>Your choices.</b> Cancel through the Stripe billing portal (linked from your receipt) or, once a contact address is listed, by emailing us. You can also read each day’s verse on the public preview page without subscribing.</li>
+    <li><b>Children.</b> This subscription is not directed at children under 13, and we do not knowingly collect their information.</li>
+    <li><b>Contact.</b> <span id="contactSlot">Use the contact details on the site if they are listed.</span></li>
+  </ol>
+</div>
+<script>
+(function(){
+  var C = window.DBC_CONFIG || {};
+  var s = document.getElementById("contactSlot");
+  if (C.contact && s) {
+    var e = String(C.contact).replace(/</g, "");
+    s.innerHTML = '<a href="mailto:' + e + '">' + e + '</a>.';
+  }
+})();
+</script>
+</body>
+</html>
